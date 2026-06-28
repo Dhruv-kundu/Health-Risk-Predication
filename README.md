@@ -1,4 +1,4 @@
-# Mini Project : Heart Risk Health Risk Predictor
+# Mini Project : Machine Learning Prediction Models
 
 A Machine Learning-based healthcare prediction system designed to assess the risk of **Heart Disease** and **Diabetes** using patient health data. This project applies data preprocessing, exploratory data analysis, visualization techniques, and machine learning algorithms to provide accurate health risk predictions.
 
